@@ -4,7 +4,7 @@
 
 | Navn                   | E-post                                        | GitHub                                        |
 |------------------------|-----------------------------------------------|-----------------------------------------------|
-| Yousif Obaid           | [Yousifo@uia.no](mailto:Yousifo@uia.no)       | [Yousif0baid](https://github.com/Yousif0baid) |
+| Yousif Obaid           | [Yousifo@uia.no](mailto:Yousifo@uia.no)       | [Yousif0baid](https://github.com/Yousef0baid) |
 | Lyubo Petrov           | [Lyubomirmp@uia.no](mailto:Lyubomirmp@uia.no) | [Lubo-mp](https://github.com/Lubo-mp)         |
 | Idar Golf              | [Idarg@uia.no](mailto:Idarg@uia.no)           | [Idar770](https://github.com/Idar770)         |
 | Mathias Ghebreselassie | [Mathiasyg@uia.no](mailto:Mathiasyg@uia.no)   | [MattiSouls](https://github.com/MattiSouls)   |
